@@ -1,0 +1,15 @@
+{
+  "name": "translator-app",
+  "version": "1.0.0",
+  "description": "Translator App using Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@vitalets/google-translate-api": "^9.2.1",
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
